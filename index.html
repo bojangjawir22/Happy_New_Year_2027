@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Selamat Tahun Baru 2027 ✨</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="stars"></div>
+  <canvas id="fireworks"></canvas>
+
+  <!-- Ganti nama file di src sesuai audio milikmu di folder yang sama -->
+  <audio id="bgMusic" src="Ify Alyssa - Semesta Menari (Official Music Video).mp3" preload="metadata"></audio>
+
+  <button class="audio-toggle" id="audioToggle" type="button" aria-label="Putar atau jeda suara">
+    <span id="audioIcon">♪</span>
+    <span id="audioLabel">Suara Off</span>
+  </button>
+
+  <main class="container">
+    <div class="badge">31 Des 2026 &bull; 1 Jan 2027</div>
+    <h1>Happy New Year <span>2027</span></h1>
+    <p class="subtitle">Satu ucapan hangat untuk menutup tahun dengan syukur dan menyambut tahun baru buat kamu.</p>
+
+    <div class="countdown" id="countdown">
+      <div class="time-box">
+        <div class="time-num" id="days">00</div>
+        <div class="time-label">Hari</div>
+      </div>
+      <div class="time-box">
+        <div class="time-num" id="hours">00</div>
+        <div class="time-label">Jam</div>
+      </div>
+      <div class="time-box">
+        <div class="time-num" id="minutes">00</div>
+        <div class="time-label">Menit</div>
+      </div>
+      <div class="time-box">
+        <div class="time-num" id="seconds">00</div>
+        <div class="time-label">Detik</div>
+      </div>
+    </div>
+
+    <button class="envelope-btn" id="openBtn" type="button">
+      <span>✉</span>
+      <span id="openBtnText">Buka Pesan</span>
+    </button>
+
+    <section class="letter-card" id="letterCard">
+      <div class="letter-greeting">Untuk kamu, Aura Choirun Alvina Riski</div>
+      <div class="letter-body">Terima kasih sudah berusaha menjadi versi terbaik sepanjang tahun 2026. Terima kasih untuk setiap tawa, cerita sederhana, dan kesabaran yang selalu kamu hadirkan di hari-hari biasa maupun saat keadaan terasa berat.
+
+Nah di tahun 2027, semoga langkah kamu selalu dimudahkan, kesehatan dan kebahagiaan senantiasa menyertaimu, serta semua hal baik yang kamu impikan perlahan menemukan jalannya.
+
+Selamat Tahun Baru 2027. Semoga tahun ini membawa lebih banyak hal positif, ketenangan, dan kenangan indah untuk kamu.</div>
+      <div class="letter-sign">Dengan hangat dariku, Bocah ingusan</div>
+    </section>
+
+    <p class="hint">Klik di mana saja pada latar belakang untuk menyalakan kembang api ✨</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
